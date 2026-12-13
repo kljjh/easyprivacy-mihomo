@@ -1,0 +1,69 @@
+name: Update EasyPrivacy
+
+on:
+  schedule:
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update.yml'
+      - 'scripts/extract_domains.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: easyprivacy-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Download EasyPrivacy and Mihomo
+        shell: bash
+        env:
+          MIHOMO_VERSION: v1.19.35
+          MIHOMO_SHA256: 9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb
+        run: |
+          work_dir="$RUNNER_TEMP/easyprivacy-build"
+          mkdir -p "$work_dir"
+          curl --fail --silent --show-error --location --retry 3 --max-time 90 \
+            https://easylist.to/easylist/easyprivacy.txt -o "$work_dir/upstream.txt"
+          curl --fail --silent --show-error --location --retry 3 --max-time 90 \
+            "https://github.com/MetaCubeX/mihomo/releases/download/$MIHOMO_VERSION/mihomo-linux-amd64-v1-$MIHOMO_VERSION.gz" \
+            -o "$work_dir/mihomo.gz"
+          printf '%s  %s\n' "$MIHOMO_SHA256" "$work_dir/mihomo.gz" | sha256sum --check
+          gzip -dc "$work_dir/mihomo.gz" > "$work_dir/mihomo"
+          chmod +x "$work_dir/mihomo"
+
+      - name: Convert and verify the rule set
+        shell: bash
+        run: |
+          work_dir="$RUNNER_TEMP/easyprivacy-build"
+          python3 scripts/extract_domains.py "$work_dir/upstream.txt" "$work_dir/EasyPrivacy.txt"
+          "$work_dir/mihomo" convert-ruleset domain text "$work_dir/EasyPrivacy.txt" "$work_dir/EasyPrivacy.mrs"
+          "$work_dir/mihomo" convert-ruleset domain mrs "$work_dir/EasyPrivacy.mrs" "$work_dir/verified.txt"
+          LC_ALL=C sort -u "$work_dir/verified.txt" > "$work_dir/verified-sorted.txt"
+          grep '^+\.' "$work_dir/EasyPrivacy.txt" | LC_ALL=C sort -u > "$work_dir/expected.txt"
+          diff -u "$work_dir/expected.txt" "$work_dir/verified-sorted.txt"
+          mkdir -p dist
+          install -m 644 "$work_dir/EasyPrivacy.txt" "$work_dir/EasyPrivacy.mrs" dist/
+
+      - name: Publish changes to main
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          git add dist/EasyPrivacy.txt dist/EasyPrivacy.mrs
+          if git diff --cached --quiet; then
+            echo 'EasyPrivacy domain rules are unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update EasyPrivacy domain rules'
+          git push origin HEAD:main
