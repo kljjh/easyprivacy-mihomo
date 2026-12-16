@@ -52,7 +52,6 @@
 +.1bw7etm93lf.www.woodbrass.com
 +.1ctc.sfr.fr
 +.1e90.pandasuite.io
-+.1epc8o1tg9zz.com
 +.1eusy6.boxoffice.adventuretix.com
 +.1hb4jkt1u2d.probemas.com
 +.1j2n061x3td.www.digi.no
@@ -18691,6 +18690,7 @@
 +.lasttaco.com
 +.latam.thomsonreuters.com
 +.laughcloth.com
++.laughingboot.net
 +.launch-analytics-plugin.launchpotato.com
 +.launch.aella.app
 +.launch.meetsaturn.com
@@ -18871,6 +18871,7 @@
 +.lifestyle.tradeshow.globalsources.com
 +.lift.acquia.com
 +.liftedknowledge.com
++.lightdiner.com
 +.lighteatery.com
 +.lightenafterthought.com
 +.lighterthinnerstronger.fiber-line.com
