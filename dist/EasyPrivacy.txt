@@ -5395,6 +5395,7 @@
 +.analytics.homebank.ro
 +.analytics.homes.com
 +.analytics.hottopic.com
++.analytics.iatitools.com
 +.analytics.id.amazongames.com
 +.analytics.idfnet.net
 +.analytics.ifanrusercontent.com
@@ -14744,6 +14745,7 @@
 +.glzsji.nordman.ru
 +.gmetrics.getbeamer.com
 +.gmmhlk.techstar.ro
++.gmn.gloo.com
 +.gmnameplate.actonservice.com
 +.gmpcyv.svinando.com
 +.gmqvql.furnwise.co.uk
@@ -15945,6 +15947,7 @@
 +.hub.firestonecompleteautocare.com
 +.hub.hubfinancial.com
 +.hub.hubinternational.com
++.hub2.eldorado.gg
 +.hubcapcafe.net
 +.hubert.branch.rocks
 +.hubmetric.samsclub.com
@@ -19515,6 +19518,7 @@
 +.linker.staging.lyrahealth.com
 +.linkhealth-app.hotdoc.com.au
 +.linking.venueapp-system.com
++.linkmil.com
 +.linkort.insights.md
 +.linkortdev.insights.md
 +.linkprod.sprive.com
@@ -23969,6 +23973,7 @@
 +.mincharge.com
 +.mindfulgem.com
 +.mine.nahnoji.cz
++.minedcoins.com
 +.mineinvoice.com
 +.minerad.com
 +.mini-site.larksuite-marketing.com
@@ -24318,6 +24323,7 @@
 +.mugapi.lazzarionline.com
 +.muhttw.spotlightstores.com
 +.mujjrh.stylenanda.com
++.muleoutlaw.com
 +.multimedia.netplusentremont.ch
 +.mundanenail.com
 +.munnin.hicsuntdra.co
@@ -27408,6 +27414,7 @@
 +.remixslot.com
 +.remnkv.doda.jp
 +.remote.carte-gr.total.fr
++.remoterange.com
 +.removeads.workers.dev
 +.remp-beam.golem.de
 +.remp.nv.ua
@@ -42018,6 +42025,7 @@
 +.wellness.palomarhealth.org
 +.wellscopy.com
 +.wemqip.misli.com
++.wentasunder.com
 +.weoccn.bonito.pl
 +.wepany.tripbeat.com
 +.wernerelectric.actonservice.com
