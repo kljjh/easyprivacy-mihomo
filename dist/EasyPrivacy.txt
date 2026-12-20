@@ -5179,6 +5179,7 @@
 +.analytics-stamp.confi.com.vc
 +.analytics-tracker.thescore.com
 +.analytics-tracking.meetup.com
++.analytics-v2.eip.telegraph.co.uk
 +.analytics-wcms.joins.net
 +.analytics-zone-1.api.leadfamly.com
 +.analytics.163.com
@@ -5880,6 +5881,7 @@
 +.ape-tagit.timeinc.net
 +.apeagle.io
 +.apenterprise.io
++.apeorganics.com
 +.aperio.leicabiosystems.com
 +.apfbrk.butorline.hu
 +.apharponloun.com
@@ -7613,6 +7615,7 @@
 +.bersondeanstevens.actonservice.com
 +.bestboundary.com
 +.bestbuy.actonservice.com
++.bestcaradvice.com
 +.bestclimbers.net
 +.bestcoffeemachine.net
 +.bestill.help.no
@@ -8154,6 +8157,7 @@
 +.brownboxgroup.com
 +.browndogmanor.com
 +.brownmouse.net
++.browsecasts.com
 +.browser-updater.yandex.net
 +.browser.pipe.aria.microsoft.com
 +.browserguides.net
@@ -10402,6 +10406,7 @@
 +.dapperdiscussion.com
 +.darkartsyoga.com
 +.darklinear.net
++.darkmeteor.com
 +.darngavel.com
 +.dart.onjoyri.de
 +.dash.getsitecontrol.com
@@ -11152,6 +11157,7 @@
 +.deleteme.intuit.com
 +.delicatecascade.com
 +.deliciousducks.com
++.deliciousrev.com
 +.delikoko.openapp.link
 +.delivery.email-pepipost.branch.rocks
 +.delivery.lululemon.com
@@ -11188,6 +11194,7 @@
 +.desuscripcion.phg.palladiumhotelgroup.com
 +.detailedgovernment.com
 +.detailedkitten.com
++.detailmgr.com
 +.details.pella.com
 +.detectdinner.com
 +.detectdiscovery.com
