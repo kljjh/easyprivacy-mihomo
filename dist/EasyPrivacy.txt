@@ -4954,6 +4954,7 @@
 +.alapita.openapp.link
 +.alb.reddit.com
 +.albanychicago.advancedtech.com
++.alchemyjewels.com
 +.ald.aldautomotive.be
 +.alereinc.actonservice.com
 +.aleroninc.actonservice.com
@@ -7689,6 +7690,7 @@
 +.bigfishapparel.com
 +.biggerbling.com
 +.bighornbasin.net
++.bigpawdesigns.com
 +.bigpicframing.com
 +.bigwetbrush.com
 +.bigworldfashion.com
@@ -9931,6 +9933,7 @@
 +.cruntn.receno.com
 +.crvayw.kagunosato.com
 +.cryo.socialblade.com
++.cryptcal.com
 +.crypticgenius.com
 +.crypto.egghead.link
 +.crystalboulevard.com
@@ -10045,6 +10048,7 @@
 +.culturedcamera.com
 +.culturedfeather.com
 +.cumbersomecarpenter.com
++.cuppadoodle.com
 +.cups.republicoftea.com
 +.curated.fieldtest.cc
 +.curatedtea.com
@@ -11834,6 +11838,7 @@
 +.dr6vcclmzwk74.cloudfront.net
 +.dragcal.com
 +.dragonbats.com
++.dragonlace.net
 +.dragontamer.net
 +.drainpaste.com
 +.dramajib.com
@@ -13817,6 +13822,7 @@
 +.finalleague.com
 +.finaloptics.com
 +.financefear.com
++.financepunch.com
 +.financialeducation-info.uchicago.edu
 +.financialservices.nada.org
 +.financialservices.teranet.ca
@@ -13860,6 +13866,7 @@
 +.fitnessmapper.com
 +.fitnesssponsor.com
 +.fitwithalpine.com
++.fivebits.net
 +.fiveplusthree.com
 +.fivesidedsquare.com
 +.fiwinet.firmenwissen.com
@@ -35091,6 +35098,7 @@
 +.stats.multiply.cloud
 +.stats.musicuniverse.education
 +.stats.myherocard.com
++.stats.myibtimes.com
 +.stats.napaconnect.ca
 +.stats.navedislam.com
 +.stats.nddmed.com
