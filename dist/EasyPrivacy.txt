@@ -5679,6 +5679,7 @@
 +.analytics.tufos.com.br
 +.analytics.turnertv.com
 +.analytics.tver.jp
++.analytics.twitter.com
 +.analytics.ubs.com
 +.analytics.uhhospitals.org
 +.analytics.underarmour.com
@@ -7454,6 +7455,7 @@
 +.banner.appsflyersdk.com
 +.bannerave.com
 +.banstat.nadavi.net
++.banyanweb.com
 +.bapages.carte-gr.total.fr
 +.barbarousbase.com
 +.barbershirts.com
@@ -7797,6 +7799,7 @@
 +.blog.trinityconsultants.com
 +.bloomreach.co
 +.bloomsend.com
++.bloomsfair.com
 +.blsoof.wirwinzer.de
 +.blue-rocket.actonservice.com
 +.blue.nbc4i.com
@@ -7871,6 +7874,7 @@
 +.bobswatches.actonservice.com
 +.boelsl.lastijerasmagicas.com
 +.boewzj.meiji-jisho.com
++.bogusreality.com
 +.boiledegglabs.com
 +.boilingbeetle.com
 +.boilingcredit.com
@@ -7892,6 +7896,7 @@
 +.boomerang.dell.com
 +.boostbehavior.com
 +.booster.osnova.io
++.boosterfunnel.com
 +.bopmkf.lolahome.es
 +.boqufs.2nn.jp
 +.boredcrown.com
@@ -8588,6 +8593,7 @@
 +.cattlecommittee.com
 +.cauldronfest.com
 +.causecherry.com
++.causeguru.com
 +.cautiouscherries.com
 +.cautiouscrate.com
 +.cautiouscredit.com
@@ -9366,6 +9372,7 @@
 +.community.chpw.org
 +.community.fusesource.com
 +.community.keeperz.app
++.commzen.com
 +.compare.easyviaggio.com
 +.compare.easyviajar.com
 +.comparereaction.com
@@ -11583,6 +11590,7 @@
 +.discoverorg.actonservice.com
 +.discreetfield.com
 +.discreetquarter.com
++.discusfishinfo.com
 +.dispatchunique.com
 +.dispeldesign.com
 +.displaymaxmerchandising.actonservice.com
@@ -12317,6 +12325,7 @@
 +.education.ricoh.ch
 +.education.ricoh.fr
 +.education.velocify.com
++.educationbyte.com
 +.educationcar.com
 +.educationlink.clear360.com
 +.educontinua.javeriana.edu.co
@@ -13515,6 +13524,7 @@
 +.exhibition.edm.globalsources.com
 +.exhibitsneeze.com
 +.eximius.epoise.com
++.existholistic.com
 +.exitachieve.myre.io
 +.exitblocked.com
 +.exmeqy.smartbuyglasses.de
@@ -23769,6 +23779,7 @@
 +.metrics.trendmicro.co.jp
 +.metrics.trendmicro.com
 +.metrics.trendyol.com
++.metrics.tresorit.com
 +.metrics.trovix.com
 +.metrics.trucker.com
 +.metrics.tryg.dk
