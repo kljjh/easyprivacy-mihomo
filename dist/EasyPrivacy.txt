@@ -7109,7 +7109,9 @@
 +.auth.carte-gr.total.fr
 +.authentic3d.actonservice.com
 +.authsmtp.happ.social
++.autoanew.com
 +.autoappearancetraining.com
++.autoeffort.com
 +.autoimmunity.thermo.com
 +.autoimmunity.thermofisher.com
 +.automate.gixxy.com
@@ -7121,6 +7123,7 @@
 +.automotive-business.vodafone.com
 +.automotive.autodeskcommunications.com
 +.automotive.balluff.com
++.autoowns.com
 +.autovista-fi.autovistagroup.com
 +.autovista-fr.autovistagroup.com
 +.autovista-se.autovistagroup.com
@@ -9161,6 +9164,7 @@
 +.cogstate.actonservice.com
 +.cogxmr.travelplanet.pl
 +.cohesive.actonservice.com
++.cohesivemind.com
 +.col.casa.it
 +.col.idealista.com
 +.col.idealista.it
@@ -11757,6 +11761,7 @@
 +.dodgebugs.com
 +.doeeyeddear.com
 +.dogcollarfavourbluff.com
++.doghunter.net
 +.doh.cq0.co
 +.dohmen.actonservice.com
 +.dollarbouquet.com
@@ -13525,6 +13530,7 @@
 +.exhibitsneeze.com
 +.eximius.epoise.com
 +.existholistic.com
++.existingwell.com
 +.exitachieve.myre.io
 +.exitblocked.com
 +.exmeqy.smartbuyglasses.de
@@ -13589,6 +13595,7 @@
 +.extralocker.com
 +.extramilefloorcare.ericksonbuilt.com
 +.extramonies.com
++.extrataco.com
 +.exuberantedge.com
 +.exwvpm.misumi-ec.com
 +.exxwhi.jmty.jp
@@ -13900,6 +13907,7 @@
 +.fkwc.sfr.fr
 +.fkxlsc.fenix-store.com
 +.fl5dpe.oui.sncf
++.flagsflyforever.com
 +.flakyfeast.com
 +.flameuncle.com
 +.flashplayerfeedback.adobe.com
