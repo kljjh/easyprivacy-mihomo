@@ -5356,6 +5356,7 @@
 +.analytics.fnni.com
 +.analytics.footballdb.com
 +.analytics.foresee.com
++.analytics.formassembly.com
 +.analytics.formstack.com
 +.analytics.freemake.com
 +.analytics.freespee.com
@@ -7123,6 +7124,7 @@
 +.automotive-business.vodafone.com
 +.automotive.autodeskcommunications.com
 +.automotive.balluff.com
++.autoooze.com
 +.autoowns.com
 +.autovista-fi.autovistagroup.com
 +.autovista-fr.autovistagroup.com
@@ -9193,6 +9195,7 @@
 +.collect.cap.ch
 +.collect.chaordicsystems.com
 +.collect.cloudsponge.com
++.collect.daangn.com
 +.collect.deel.com
 +.collect.elvia.ch
 +.collect.ezidox.com
@@ -13817,6 +13820,7 @@
 +.fi.on-channel.com
 +.fiawmk.empik.com
 +.fiber.zayo.com
++.fictioncoop.com
 +.fiduciaryfirst.actonservice.com
 +.fieldconfig.com
 +.fight.offtherecord.com
@@ -13839,6 +13843,7 @@
 +.finalleague.com
 +.finaloptics.com
 +.financefear.com
++.financegrab.com
 +.financepunch.com
 +.financialeducation-info.uchicago.edu
 +.financialservices.nada.org
@@ -13956,6 +13961,7 @@
 +.fluxdecor.com
 +.fly.caljetelite.com
 +.flyflightstar.com
++.flyrighttees.com
 +.flystranger.com
 +.flysupercars.com
 +.flyyoung.net
@@ -13979,6 +13985,7 @@
 +.fnoqgg.roninwear.com
 +.fnvma.milanuncios.com
 +.focalvocabulary.com
++.focusedrider.com
 +.focusfitwear.com
 +.fog.pixual.co
 +.fokbrd.impo.ch
@@ -14071,6 +14078,7 @@
 +.forms2.vistage.com
 +.forpci3.siege-corp.com
 +.fortbeach.com
++.forthsocial.com
 +.fortunatemark.com
 +.fortyninemaps.com
 +.forwardslashetc.com
@@ -14216,6 +14224,7 @@
 +.friedone.com
 +.friendlycrayon.com
 +.friendlyfold.com
++.friendlylook.com
 +.friends.hyll.com
 +.frog.editorx.com
 +.frog.yuanfudao.com
@@ -14421,6 +14430,7 @@
 +.gammamaximum.com
 +.ganon.yahoo.com
 +.gardenovens.com
++.garterbox.com
 +.garvum.julesb.co.uk
 +.gas-sensing.spec-sensors.com
 +.gaslessgrapes.com
@@ -14769,6 +14779,7 @@
 +.globalcommunications.sc.com
 +.globale-analytics-sdk.global-e.com
 +.globaleloqua.americanexpress.com
++.globalgloss.com
 +.globallearningsystems.actonservice.com
 +.globalmed.actonservice.com
 +.globalorders.net
@@ -20538,6 +20549,7 @@
 +.mandrillapp.zola.com
 +.mangamad.com
 +.manilazoo.com
++.mansempire.com
 +.manufacturing.autodeskcommunications.com
 +.manydiamonds.com
 +.manyfishes.com
@@ -24687,6 +24699,7 @@
 +.newsvehicles.com
 +.newtest.wunderman-email.cjm.adobe.com
 +.nex.163.com
++.nextfemale.com
 +.nextsmarty.com
 +.nexttopchef.com
 +.nexus.firecrown.com
@@ -26536,6 +26549,7 @@
 +.pos.baidu.com
 +.posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 +.posgrados.unisabana.edu.co
++.poshtubs.com
 +.possibilities.theajinetwork.com
 +.possibleboats.com
 +.possiblepencil.com
@@ -33131,6 +33145,7 @@
 +.smwvlc.intermixonline.com
 +.smxmlr.shimojima.jp
 +.smy.iheart.com
++.snackmittens.com
 +.snacksalive.com
 +.snacktoken.com
 +.snakenecklace.com
@@ -33639,6 +33654,7 @@
 +.spicesonwheels.com
 +.spicevikings.com
 +.spicyframes.com
++.spicyprints.com
 +.spiffymachine.com
 +.spigte.shopee.tw
 +.spinnaker-js.com
@@ -37202,6 +37218,7 @@
 +.theme.echovisuals.com
 +.themegoats.com
 +.themepicker.com
++.themerun.com
 +.thepetcube.com
 +.thepixelpioneer.com
 +.thepowerstones.com
@@ -41498,6 +41515,7 @@
 +.voice.thewealthadvisor.com
 +.voicepins.com
 +.voicewinds.com
++.voidcolor.com
 +.voidgoo.com
 +.voiply.actonservice.com
 +.vois.vodafone.com
@@ -42215,6 +42233,7 @@
 +.worker-app.buildforce.com
 +.workforcetrends.advancedtech.com
 +.workhorsefunds.com
++.workingeagle.com
 +.workoperation.com
 +.workplace.ricoh.de
 +.workplace.ricoh.ie
