@@ -5900,6 +5900,7 @@
 +.api.autopilothq.com
 +.api.bunzlaucastle.com
 +.api.croct.io
++.api.data.pt.mcclatchy.com
 +.api.digitalpiloten.org
 +.api.elliehuxtable.com
 +.api.fuck.education
@@ -10275,6 +10276,7 @@
 +.d.xapcard.com
 +.d10lpsik1i8c69.cloudfront.net
 +.d11bdev7tcn7wh.cloudfront.net
++.d142xaskhyz56v.cloudfront.net
 +.d169bbxks24g2u.cloudfront.net
 +.d16fk4ms6rqz1v.cloudfront.net
 +.d16hi2v1mh7lg7.cloudfront.net
@@ -11067,6 +11069,7 @@
 +.dcsqim.socialdeal.nl
 +.dcv4p460uqa46.cloudfront.net
 +.dcxusu.lacuracao.pe
++.dd.auspost.com.au
 +.dd.bellesdemeures.com
 +.dd.betano.com
 +.dd.control4.com
@@ -14226,6 +14229,7 @@
 +.friendlyfold.com
 +.friendlylook.com
 +.friends.hyll.com
++.friskyfever.com
 +.frog.editorx.com
 +.frog.yuanfudao.com
 +.frogator.com
@@ -14287,15 +14291,19 @@
 +.fuicmy.hana-mail.jp
 +.fujifilmdb.fujifilmdiosynth.com
 +.fullerton-app.hotdoc.com.au
++.fullpeek.com
 +.fullrestore.net
 +.fulmar.net.anwalt.de
 +.fumblingform.com
 +.functionalcrown.com
 +.functionalfeather.com
++.fundguidebook.com
 +.fundraising.centuryresources.com
++.fundsrevealed.com
 +.funkpit.com
 +.funnelbox.actonservice.com
 +.funnelserv.systems
++.funnyhobby.com
 +.funoverbored.com
 +.funoverflow.com
 +.funtoyplanet.com
@@ -19966,6 +19974,8 @@
 +.log.rhythmtowers.com
 +.log.rutube.ru
 +.log.seekda.com
++.log.shortbread.analytics.console.aws.a2z.com
++.log.shortbread.console.api.aws
 +.log.sina.cn
 +.log.snapdeal.com
 +.log.strawpoll.com
@@ -20229,6 +20239,7 @@
 +.lrp7.carrefour-banque.fr
 +.lrpoland.wolterskluwer.com
 +.lrslovakia.wolterskluwer.com
++.ls.dycdn.net
 +.lsdm.co
 +.lsixuz.agrifournitures.fr
 +.lslynl.chiashake.cz
@@ -26676,6 +26687,7 @@
 +.private.roche.com
 +.private.wccftech.com
 +.privateclient.hubinternational.com
++.privyrecords.com
 +.prkvlr.camper.com
 +.prnzxf.glamira.se
 +.pro.bizportal.co.il
@@ -26798,6 +26810,7 @@
 +.prvizg.shurgard.be
 +.prx6.destinia.ch
 +.przucu.elkjop.no
++.ps.log.rw
 +.ps.pmu.fr
 +.psbiaf.converse.com
 +.psfcnf.ochsnersport.ch
@@ -27365,6 +27378,7 @@
 +.redclassic.actonservice.com
 +.redditstream.arborapps.io
 +.reddwarf.till-sanders.de
++.redefinethe.net
 +.redexecs.com
 +.redirect.cuballama.com
 +.redirect.indacar.io
@@ -27805,6 +27819,7 @@
 +.root9b.actonservice.com
 +.ros3d4dbs3px.salud-masculina.info
 +.roseincome.com
++.rotproof.com
 +.rottenray.com
 +.roulette.abzorbagames.com
 +.routebug.com
@@ -28855,6 +28870,7 @@
 +.screechingfurniture.com
 +.screechingstocking.com
 +.screechingstove.com
++.screenandhire.com
 +.screenphotos.com
 +.scribblestring.com
 +.scribe.wongnai.com
@@ -29848,6 +29864,7 @@
 +.show.decorex.com
 +.show.kbb.co.uk
 +.showcase.inhaabit.com
++.showntour.com
 +.showsteel.com
 +.shqmetrics.sony.com
 +.shredform.com
@@ -35781,6 +35798,7 @@
 +.summary.instaread.co
 +.summerhamster.com
 +.summerobject.com
++.summerroofer.com
 +.summit.edm.globalsources.com
 +.suncanny.marvel.com
 +.suncanny.marvelhq.com
@@ -37581,6 +37599,8 @@
 +.toolforthought.com
 +.tools.ricoh.co.uk
 +.tools.ricoh.de
++.tools.shortbread.analytics.console.aws.a2z.com
++.tools.shortbread.panorama.console.api.aws
 +.toonboom.actonservice.com
 +.toonboomanimation.actonservice.com
 +.top-fwz1.mail.ru
