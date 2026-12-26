@@ -4865,6 +4865,7 @@
 +.agxwhz.bloomingdales.sa
 +.ahachi.dietnavi.com
 +.ahachi.dreamdenki.jp
++.ahaphim.com
 +.ahbyjm.fiever.com.br
 +.aheadday.com
 +.aheadgrow.com
@@ -6842,6 +6843,7 @@
 +.apssdc.epoise.com
 +.apssdctest.epoise.com
 +.aptare.actonservice.com
++.aptimesi.cmsfly.com
 +.aptoide-mmp.aptoide.com
 +.apwip-dev.actonservice.com
 +.apwip.actonservice.com
@@ -6997,6 +6999,7 @@
 +.assinatura.marketingbmg.bancobmg.com.br
 +.assistancetrack.changehealthcare.com
 +.assistant.dg1.com
++.assistingauto.com
 +.association.locktonaffinity.net
 +.assure360.actonservice.com
 +.assuredroute.com
@@ -7482,6 +7485,7 @@
 +.bat.bing.com
 +.bat.bing.net
 +.bat.maydream.com
++.bathchannel.com
 +.baton.cuetv.online
 +.bats.video.yahoo.com
 +.battleburst.com
@@ -15370,6 +15374,7 @@
 +.goldenhelix.actonservice.com
 +.goldenpaints.actonservice.com
 +.goldfishgrowth.com
++.goldrevue.com
 +.goldstudies.com
 +.golfcartlaws.com
 +.golfersrow.com
@@ -15698,6 +15703,7 @@
 +.heartbreakingmind.com
 +.heartflow.actonservice.com
 +.hearthow.com
++.heateon.com
 +.heathstyle.com
 +.heatmap.support-inc.co.jp
 +.heatmaps.lcisoft.it
@@ -15745,6 +15751,7 @@
 +.hevqaz.submarino.com.br
 +.heyaxr.fashiondays.bg
 +.heycomputers.com
++.heycrate.com
 +.heyhotshots.com
 +.hf.forevernetworks.com
 +.hfc195b.com
@@ -15802,6 +15809,7 @@
 +.hit.skrz.cz
 +.hitachi-hightech-as.actonservice.com
 +.hitboxdesigns.com
++.hiteast.net
 +.hitmse.altinbas.com
 +.hits.antena3.com
 +.hits.dealer.com
@@ -15929,6 +15937,7 @@
 +.host.roxiapp.com
 +.host11.traffic-builders.com
 +.hostchutney.com
++.hostwaves.com
 +.hotel-marketing.hrs.com
 +.hotelcloset.com
 +.houseahoy.com
@@ -20345,6 +20354,7 @@
 +.lzwxzz.chintaistyle.jp
 +.m-m.actonservice.com
 +.m-t.topya.com
++.m-tag.tver.jp
 +.m-test.papertrail.io
 +.m.1gr.cz
 +.m.acmgloballab.com
@@ -20556,6 +20566,7 @@
 +.managedaccounts.rockymountainpower.net
 +.manamoment.com
 +.manateemotors.com
++.mandalafairy.com
 +.mandant.net.anwalt.de
 +.mandrillapp.zola.com
 +.mangamad.com
@@ -26102,6 +26113,7 @@
 +.phonetrack.hukumkaikka.in
 +.photography.hursey.com
 +.photohints.com
++.photos.pixlee.co
 +.photosubscribe.com
 +.phpmyadmin.toolmonger.net.jumia.co.tz
 +.phpstat.cntcm.com.cn
@@ -26307,6 +26319,7 @@
 +.pl.weinshops.online
 +.pla.fwdcdn.com
 +.pla.pearlinsurance.com
++.pla.uqload.vc
 +.pla.wigglepixel.nl
 +.placeframe.com
 +.placidactivity.com
@@ -34117,6 +34130,7 @@
 +.sst.fdiintelligence.com
 +.sst.koelewijn.nl
 +.sst.leroymerlin.pl
++.sst.merchology.com
 +.sst.shopware.com
 +.sst.vrijopnaam.nl
 +.sstat.3pagen.at
@@ -34635,6 +34649,7 @@
 +.stat.y.qq.com
 +.stat.youpin.mi.com
 +.stat.zol.com.cn
++.statcatch.com
 +.statdb.pressflex.com
 +.statdynamic.com
 +.static-tracking.klaviyo.com
@@ -39903,6 +39918,7 @@
 +.trail.thomsonreuters.com.my
 +.trail.thomsonreuters.com.sg
 +.trail.thomsonreuters.in
++.trailsec.com
 +.training.hager.co.uk
 +.training.indigobusiness.co.uk
 +.training.thunderhead.com
@@ -41701,6 +41717,7 @@
 +.wafoub.graindemalice.fr
 +.waitingnumber.com
 +.wal.wolfram.com
++.walkingsmiles.com
 +.walkourworld.com
 +.wallet.chain.com
 +.wamahe.wokularach.pl
