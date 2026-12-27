@@ -7590,6 +7590,7 @@
 +.beanworks.actonservice.com
 +.bears.daigostudio.com
 +.beastbook.net
++.beasthabits.com
 +.beat.yourtv.jp
 +.beaumont.actonservice.com
 +.beautifulrope.com
@@ -7692,6 +7693,7 @@
 +.bibglj.timberland.fr
 +.bicp-analytics.postscript.io
 +.bidder.mediams.mb.softbank.jp
++.bidfall.com
 +.bidgx.com
 +.bidpapers.com
 +.bidswitch.net
@@ -9041,6 +9043,7 @@
 +.cloudjumbo.com
 +.cloudmetrics.xenforo.com
 +.cloudninefresh.com
++.cloudroute.net
 +.cloudwp.io
 +.clovehall.com
 +.cloverkeys.com
@@ -11859,6 +11862,7 @@
 +.dqs3.darjeeling.fr
 +.dqsfil.pikolinos.com
 +.dr6vcclmzwk74.cloudfront.net
++.draftsbox.com
 +.dragcal.com
 +.dragonbats.com
 +.dragonlace.net
@@ -14311,6 +14315,7 @@
 +.funoverbored.com
 +.funoverflow.com
 +.funtoyplanet.com
++.funwithamber.com
 +.fuooms.aetrex.com
 +.furiousvinyl.com
 +.furlhp.kango.mynavi.jp
@@ -16135,6 +16140,7 @@
 +.icas.ikea.com
 +.icas.ikea.net
 +.icaubf.casamundo.de
++.icebinder.com
 +.icfckg.myft.com.br
 +.icg-in.com
 +.icg-in.info
@@ -18757,6 +18763,7 @@
 +.largebrass.com
 +.largetony.com
 +.laserconcepts.actonservice.com
++.lashparlor.com
 +.lastanonymous.com
 +.lasttaco.com
 +.latam.thomsonreuters.com
@@ -18880,6 +18887,7 @@
 +.lemonsandjoy.com
 +.lenpmh.francoisesaget.com
 +.leo1.leon-de-bruxelles.fr
++.lessongoods.com
 +.lessonsnetwork.com
 +.let1.devialet.com
 +.lets-dev.irl.com
@@ -19588,6 +19596,7 @@
 +.linkmil.com
 +.linkort.insights.md
 +.linkortdev.insights.md
++.linkpremiere.com
 +.linkprod.sprive.com
 +.links-anz.afterpay.com
 +.links-dev.letzbig.com
@@ -26464,6 +26473,7 @@
 +.play.waka8et.com
 +.play.wavelength.zone
 +.playbook.convio.com
++.playdynamo.com
 +.player-metrics.instaread.co
 +.player-telemetry.vimeo.com
 +.playerhappy.com
@@ -29608,6 +29618,7 @@
 +.seniorliving.wyndemerelcs.com
 +.seniors.fairportbaptisthomes.org
 +.senlvg.secretsdujeu.com
++.senscal.com
 +.sense.cliexa.com
 +.sentiment.icis.com
 +.sentinelp.com
@@ -33723,6 +33734,7 @@
 +.sprysummit.com
 +.spscas.hitachi-solutions.co.jp
 +.spt.ahram.org.eg
++.spudgap.com
 +.spuriousair.com
 +.spurioussquirrel.com
 +.spuriousstranger.com
@@ -35730,6 +35742,7 @@
 +.studentadvantage.actonservice.com
 +.studio.joinsalut.com
 +.studioalkaline.com
++.studioportray.com
 +.study.jcu.edu.au
 +.study.vu.edu.au
 +.studycooking.com
