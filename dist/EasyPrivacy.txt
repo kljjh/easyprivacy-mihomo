@@ -8539,10 +8539,14 @@
 +.carbongarden.net
 +.carburanalyticsspace.carte-gr.total.fr
 +.carburez-a-l-emotion.carte-gr.total.fr
++.carcheetah.com
++.carconqueror.com
 +.card.getgifted.com
 +.card.pingpro.com
++.cardcoyote.com
 +.cardexchanges.carte-gr.total.fr
 +.cardinalretirement.actonservice.com
++.cardmanor.com
 +.cardmethod.com
 +.cardproducer.com
 +.care.excellence.kaweahhealth.org
@@ -16864,6 +16868,7 @@
 +.indiyo.38-8931.com
 +.indmetric.rediff.com
 +.indoeasia.edm.globalsources.com
++.indoorluxury.com
 +.indscout.com
 +.ineed2s.ro
 +.inencr.woodhouseclothing.com
@@ -20076,6 +20081,7 @@
 +.look-ahead.nurturemarketing.com
 +.loopcybersec.com
 +.looprecycled.com
++.loopsknitting.com
 +.loosecase.com
 +.looseloaf.com
 +.looseunits.com
@@ -20581,6 +20587,7 @@
 +.mangamad.com
 +.manilazoo.com
 +.mansempire.com
++.mansionroar.com
 +.manufacturing.autodeskcommunications.com
 +.manydiamonds.com
 +.manyfishes.com
@@ -22092,6 +22099,7 @@
 +.marsh.actonservice.com
 +.marshinsurance.actonservice.com
 +.marsnextdoor.com
++.marsnextstop.com
 +.marsupial.roleup.com
 +.martech.wavenet.com.tw
 +.marty.zappos.com
@@ -24414,6 +24422,7 @@
 +.muqtti.motoin.de
 +.mushroomgods.com
 +.mushywaste.com
++.musicactivists.com
 +.musicenforcer.com
 +.musicflashcard.com
 +.muteknife.com
@@ -24509,6 +24518,7 @@
 +.mysingleromance.com
 +.mysite.webroot.com
 +.mysketchpad.com
++.myskinguru.com
 +.mystery.vfmleonardo.com
 +.mysticalagoon.com
 +.mythweaver.net
@@ -24532,6 +24542,7 @@
 +.nadelle.wantsext.me
 +.nafmxc.1083.fr
 +.naidileobram.actonservice.com
++.nailcal.com
 +.naillearn.com
 +.naivestatement.com
 +.nakisa.actonservice.com
@@ -24610,6 +24621,7 @@
 +.neosllc.actonservice.com
 +.neowiv.brumbrum.it
 +.nerdworldcon.com
++.nerdyflair.com
 +.nerldv.ullapopken.pl
 +.nervoussummer.com
 +.nestbuyers.com
@@ -25687,6 +25699,7 @@
 +.ounwut.thehappyplanner.com
 +.our.sunshinecoast.qld.gov.au
 +.ourblogthing.com
++.ourcozycubbyhole.com
 +.oursustainable.com
 +.out.information.maileva.com
 +.out.velpa.pl
@@ -26503,6 +26516,7 @@
 +.pluckypocket.com
 +.pluckyzone.com
 +.pluggedlabs.com
++.pluginsforyou.com
 +.plugs.jameco.com
 +.plusavecmoins.adp.ca
 +.pluto.smallpdf.com
@@ -26690,6 +26704,7 @@
 +.primavera.actonservice.com
 +.prime.net.jumia.co.tz
 +.princessbeak.com
++.printasylum.com
 +.priority-app.hotdoc.com.au
 +.prism.drivingkyoto.com
 +.prism.feurer-network.ch
@@ -26901,6 +26916,7 @@
 +.puppiesart.com
 +.purcartz.com
 +.purebloom.net
++.puritytowers.com
 +.purple-hit.com
 +.purple.mongodb.com
 +.purpletalk.actonservice.com
@@ -29860,6 +29876,7 @@
 +.shesubscriptions.com
 +.shgcdn3.com
 +.shhoix0fuonj0hz6.net.fidor.de
++.shinycreated.com
 +.shinypond.com
 +.shipsboats.com
 +.shipsmarter.idrivelogistics.com
@@ -29923,6 +29940,7 @@
 +.siliconslow.com
 +.siliconuser.com
 +.silkyslumber.com
++.sillyconfusion.com
 +.sillyscrew.com
 +.simetra.tracking.ringieraxelspringer.tech
 +.simg.bwin.be
@@ -35859,6 +35877,7 @@
 +.supvka.colancolan.com
 +.surfacesmedia.com
 +.surfform.com
++.surfingfor.com
 +.surfshark.events
 +.surftogether.net
 +.suriwl.petsmart.com
