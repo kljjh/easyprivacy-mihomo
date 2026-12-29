@@ -8543,12 +8543,14 @@
 +.carconqueror.com
 +.card.getgifted.com
 +.card.pingpro.com
++.cardcolleague.com
 +.cardcoyote.com
 +.cardexchanges.carte-gr.total.fr
 +.cardinalretirement.actonservice.com
 +.cardmanor.com
 +.cardmethod.com
 +.cardproducer.com
++.cardscouting.com
 +.care.excellence.kaweahhealth.org
 +.care.mercycare.org
 +.care.oakstreethealth.com
@@ -8823,6 +8825,7 @@
 +.circlelevel.com
 +.cis.schibsted.com
 +.cisco-eagle.actonservice.com
++.cispromos.com
 +.ciszhp.finanzfrage.net
 +.ciszhp.gesundheitsfrage.net
 +.ciszhp.motorradfrage.net
@@ -14504,6 +14507,7 @@
 +.gedozw.autoscout24.cz
 +.geekactive.com
 +.geekbackyard.com
++.geekexcess.com
 +.gefkkw.cyberport.de
 +.gejzgq.gehaltsvergleich.com
 +.gemlithium.com
@@ -25826,6 +25830,7 @@
 +.pac.thescottishsun.co.uk
 +.pac.thesun.co.uk
 +.pac.thetimes.com
++.packetgarden.com
 +.pacstainless.actonservice.com
 +.paeppk.spar-mit.com
 +.page-events-ustats.udemy.com
@@ -26198,12 +26203,14 @@
 +.piquantvortex.com
 +.pirateclan-alternate.kano.link
 +.pirateclan.kano.link
++.piratekarma.com
 +.pirounakia.openapp.link
 +.pitapan.openapp.link
 +.pitatisisminis.openapp.link
 +.pitcher.actonservice.com
 +.pitmanmusic.com
 +.pittaking.openapp.link
++.pitykitty.com
 +.pivotfresh.com
 +.pivotpointsecurity.actonservice.com
 +.pix.airbusgroup.com
@@ -27741,6 +27748,7 @@
 +.retrievemint.com
 +.retrocrypt.com
 +.retrorays.com
++.retrorecap.com
 +.reuniondepadres.unisabana.edu.co
 +.reverb.digitalviscosity.com
 +.reversetickets.com
@@ -29922,6 +29930,7 @@
 +.sid.nordstrom.com
 +.siderain.com
 +.sidetrades.com
++.sierraflow.net
 +.sierrakermit.com
 +.siewmi.uncommongoods.com
 +.sig.ig.com
@@ -33693,6 +33702,7 @@
 +.speciesjewelry.com
 +.spectacularstamp.com
 +.spectrum.gettyimages.com
++.speedhelper.com
 +.speedmethod.com
 +.speedtrap.shopdirect.com
 +.speedyfox.io
@@ -37310,6 +37320,7 @@
 +.thoseshades.com
 +.thoughtlessknot.com
 +.thraka.openapp.link
++.threeaxioms.com
 +.threechurch.com
 +.threetruck.com
 +.thriftyguru.com
@@ -41416,6 +41427,7 @@
 +.verybinary.com
 +.verybouncy.com
 +.veselchaga.link
++.vesselposition.com
 +.vetsource.actonservice.com
 +.vewbab.entertainmentearth.com
 +.vezsyr.bxblue.com.br
